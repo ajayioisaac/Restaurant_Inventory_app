@@ -1,0 +1,6 @@
+__pychche__/
+*.pyc
+*.pyo
+*.sqlite3
+*env
+reports/

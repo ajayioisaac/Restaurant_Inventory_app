@@ -9,3 +9,4 @@ python-jose[cryptography]   # For JWT auth
 alembic
 redis
 pandas
+pyodbc
